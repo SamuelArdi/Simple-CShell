@@ -68,7 +68,9 @@ This is a minimal shell. It does not support:
 - Command history or line editing
 
 ## Ideas for later
+A set of ideas in no particular order of importance:
 
+- Native support for Windows
 - Line editing and history with GNU `readline`
 - Quoted arguments
 - Redirection and pipes

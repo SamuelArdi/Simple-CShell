@@ -39,7 +39,7 @@ Example session:
 CShell.c  CShell_Builtins.c  CShell_Builtins.h  README.md  cshell
 > cd ..
 > help
-Samuel Ardi's CShell
+Samuel Ardi's Simple CShell
 Type program names and arguments, and hit enter.
 The following are built in:
  cd

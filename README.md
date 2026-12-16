@@ -21,9 +21,16 @@ I made this as a learning project to understand how shells work: `fork`, `execvp
 - `gcc` and `make` (or any C compiler)
 
 ## Build
+With gcc:
 
 ```sh
 gcc -Wall -Wextra -g -o cshell CShell.c CShell_Builtins.c
+```
+
+Or with Make:
+
+```sh
+make
 ```
 
 ## Run

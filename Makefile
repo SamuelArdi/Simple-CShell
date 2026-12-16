@@ -1,2 +1,2 @@
-cshell: CShell.c CShell_Bulitin.c CShell_Bulitins.h
-	gcc -Wall -Wextra -g -o cshell CShell.c CShell_Builtins.c
+cshell: CShell.c CShell_Builtins.c CShell_Builtins.h
+	gcc -Wall -Wextra -std=c99 -g -o cshell CShell.c CShell_Builtins.c

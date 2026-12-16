@@ -14,7 +14,7 @@ char *builtin_str[] = {"cd", "help", "exit"};
 
 int (*builtin_func[])(char **) = {&csl_cd, &csl_help, &csl_exit};
 
-/* int csl_num_builtins(void) { return sizeof(builtin_str) / sizeof(char *); } */
+int csl_num_builtins(void) { return sizeof(builtin_str) / sizeof(char *); }
 
 // builtin function implementations
 int csl_cd(char **args) {
@@ -33,7 +33,7 @@ int csl_cd(char **args) {
 
 int csl_help(char **args) {
   int i;
-  printf("Samuel Ardi's Simple CShell\n");
+  printf("Samuel Ardi's Simple nCShell\n");
   printf("Type program names and arguments, and hit enter.\n");
   printf("The following are built in:\n");
 
